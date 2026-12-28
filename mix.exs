@@ -37,7 +37,7 @@ defmodule MBTAV3API.MixProject do
       {:ex_machina, "~> 2.8.2", only: :test},
       {:httpoison, "~> 3.0.0"},
       {:jason, "~> 1.1"},
-      {:meck, "~> 1.2.0", only: :test, override: true},
+      {:meck, "~> 1.3.0", only: :test, override: true},
       {:mock, "~> 0.3.9", only: :test},
       {:phoenix_pubsub, "~> 2.1"},
       {:plug, "~> 1.15", only: :test},
